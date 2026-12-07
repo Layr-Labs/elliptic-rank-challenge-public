@@ -1,0 +1,62 @@
+extended cut: S(10^5) >= 48.00 (8363 primes in the tabx file)
+progression mode: inner values divisible by 1 further primes of W
+outer-value restriction: >= 3 of the primes 7..47 divide q; role B (q = the smaller number, |p| > q)
+terrapinelf divisibility restriction: p*q divisible by 9 25 (inner progression modulus x prime powers not dividing q)
+q range 1..1720057899 (automatic cap 1720057899)
+tables ready in 0.5s: 1228 odd primes (stage1 61)
+stage-1 table entries within +-11
+stage-1 kernel: packed + SWAR byte-lane blocks
+stage-2 early exit: S(700) >= 12.000000
+q<658351  cand 5.39e+10  rate 2.69e+09/s  hits 116033
+q<1255893  cand 1.06e+11  rate 2.63e+09/s  hits 233070
+q<1815517  cand 1.55e+11  rate 2.57e+09/s  hits 348172
+q<2356476  cand 2.03e+11  rate 2.53e+09/s  hits 461282
+q<2924244  cand 2.53e+11  rate 2.52e+09/s  hits 576597
+q<3479851  cand 3.02e+11  rate 2.51e+09/s  hits 693286
+q<4049452  cand 3.5e+11  rate 2.49e+09/s  hits 806736
+q<4620383  cand 3.99e+11  rate 2.49e+09/s  hits 920374
+q<5168476  cand 4.48e+11  rate 2.48e+09/s  hits 1035678
+q<5769226  cand 4.99e+11  rate 2.48e+09/s  hits 1153412
+q<6318676  cand 5.48e+11  rate 2.48e+09/s  hits 1270482
+q<6904976  cand 5.97e+11  rate 2.48e+09/s  hits 1384518
+q<7498162  cand 6.47e+11  rate 2.48e+09/s  hits 1499048
+q<8108101  cand 6.98e+11  rate 2.48e+09/s  hits 1616021
+q<8697826  cand 7.48e+11  rate 2.48e+09/s  hits 1731197
+q<9320676  cand 7.99e+11  rate 2.49e+09/s  hits 1848823
+q<9921304  cand 8.49e+11  rate 2.49e+09/s  hits 1964438
+q<10546768  cand 9e+11  rate 2.49e+09/s  hits 2080132
+q<11153026  cand 9.5e+11  rate 2.49e+09/s  hits 2194303
+q<11813176  cand 1e+12  rate 2.5e+09/s  hits 2311284
+q<12445876  cand 1.05e+12  rate 2.5e+09/s  hits 2425865
+q<13119976  cand 1.11e+12  rate 2.5e+09/s  hits 2545329
+q<13735151  cand 1.16e+12  rate 2.5e+09/s  hits 2660233
+q<14347576  cand 1.21e+12  rate 2.5e+09/s  hits 2774645
+q<14968351  cand 1.26e+12  rate 2.51e+09/s  hits 2890366
+q<15607801  cand 1.31e+12  rate 2.51e+09/s  hits 3008781
+q<16223626  cand 1.36e+12  rate 2.51e+09/s  hits 3127140
+q<16808604  cand 1.41e+12  rate 2.51e+09/s  hits 3240828
+q<17395651  cand 1.46e+12  rate 2.51e+09/s  hits 3353413
+q<17998651  cand 1.51e+12  rate 2.51e+09/s  hits 3467910
+q<18583426  cand 1.56e+12  rate 2.51e+09/s  hits 3578256
+q<19148676  cand 1.61e+12  rate 2.51e+09/s  hits 3687505
+q<19723551  cand 1.66e+12  rate 2.51e+09/s  hits 3796831
+q<20288277  cand 1.71e+12  rate 2.5e+09/s  hits 3906142
+q<20869201  cand 1.76e+12  rate 2.5e+09/s  hits 4013415
+q<21467251  cand 1.81e+12  rate 2.5e+09/s  hits 4123689
+q<22061026  cand 1.86e+12  rate 2.5e+09/s  hits 4234139
+q<22619926  cand 1.91e+12  rate 2.5e+09/s  hits 4344635
+q<23221238  cand 1.96e+12  rate 2.5e+09/s  hits 4453403
+q<23780989  cand 2.01e+12  rate 2.5e+09/s  hits 4562251
+q<24317060  cand 2.05e+12  rate 2.49e+09/s  hits 4668633
+q<24876226  cand 2.1e+12  rate 2.49e+09/s  hits 4778560
+q<25432876  cand 2.15e+12  rate 2.49e+09/s  hits 4887776
+q<26026826  cand 2.2e+12  rate 2.49e+09/s  hits 4995139
+q<26565573  cand 2.25e+12  rate 2.49e+09/s  hits 5101946
+q<27129026  cand 2.3e+12  rate 2.49e+09/s  hits 5209301
+q<27712126  cand 2.35e+12  rate 2.49e+09/s  hits 5318746
+q<28286726  cand 2.39e+12  rate 2.48e+09/s  hits 5425156
+q<28885026  cand 2.44e+12  rate 2.48e+09/s  hits 5533144
+q<29430226  cand 2.49e+12  rate 2.48e+09/s  hits 5640102
+q<29967276  cand 2.54e+12  rate 2.48e+09/s  hits 5747140
+q<30553251  cand 2.59e+12  rate 2.48e+09/s  hits 5854805
+q<31066426  cand 2.64e+12  rate 2.48e+09/s  hits 5959033

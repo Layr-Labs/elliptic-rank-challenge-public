@@ -1,0 +1,696 @@
+14:01:15 z5p t3n3 start
+14:17:09 z5p t5n1B_18.2_19.4 start
+14:17:11 z5p t4n2B_18.2_20.4364 start
+14:20:59 z5p t5n3B_18.2_20.4364 start
+14:21:58 z5p t5n3B_18.2_20.4364 done: done: candidates 82191296131  after S300 71378610  after S2000 5028  output 4  (hit-buffer overflow 0)
+14:21:58 z5p t6n2B_18.2_20.4364 start
+14:22:35 z5p t6n2B_18.2_20.4364 done: done: candidates 46830961782  after S300 148552786  after S2000 32663  output 2  (hit-buffer overflow 0)
+14:22:35 z5p t6n1B_18.2_19.4 start
+14:23:15 z5p t6n1B_18.2_19.4 done: done: candidates 39933102841  after S300 175239759  after S2000 41957  output 3  (hit-buffer overflow 0)
+14:23:15 z5p t6n3B_18.2_20.4364 start
+14:23:29 z5p t6n3B_18.2_20.4364 done: done: candidates 2395139073  after S300 5551954  after S2000 1173  output 0  (hit-buffer overflow 0)
+14:23:29 z5p t4n3B_18.2_20.4364 start
+14:23:31 rankstream /root/ecrank-work/z5p/t5n3B_18.2_20.4364 finished: 4 ranked
+14:24:15 rankstream /root/ecrank-work/z5p/t6n3B_18.2_20.4364 finished:  ranked
+14:24:18 rankstream /root/ecrank-work/z5p/t6n2B_18.2_20.4364 finished: 2 ranked
+14:24:49 rankstream /root/ecrank-work/z5p/t6n1B_18.2_19.4 finished: 3 ranked
+14:28:46 z5p t5n1B_18.2_19.4 done: done: candidates 1170834698313  after S300 2105633292  after S2000 170871  output 5  (hit-buffer overflow 0)
+14:30:02 rankstream /root/ecrank-work/z5p/t5n1B_18.2_19.4 finished: 5 ranked
+14:35:27 z5p t4n3B_18.2_20.4364 done: done: candidates 1842245563380  after S300 5368036346  after S2000 1276916  output 156  (hit-buffer overflow 0)
+14:35:27 z5p t5n2B_18.2_20.4364 start
+14:36:42 z5p t6n3A_18.2_20.4364 start
+14:36:53 z5p t6n3A_18.2_20.4364 done: done: candidates 2887640088  after S300 6302546  after S2000 1446  output 1  (hit-buffer overflow 0)
+14:36:53 z5p t5n3A_18.2_20.4364 start
+14:38:09 z5p t5n3A_18.2_20.4364 done: done: candidates 77226503901  after S300 190736574  after S2000 43427  output 29  (hit-buffer overflow 0)
+14:38:09 z5p t6n2A_18.2_20.4364 start
+14:38:33 z5p t6n2A_18.2_20.4364 done: done: candidates 52954662703  after S300 159922544  after S2000 35404  output 7  (hit-buffer overflow 0)
+14:38:33 z5p t6n1A_18.2_19.4 start
+14:38:59 rankstream /root/ecrank-work/z5p/t6n3A_18.2_20.4364 finished: 1 ranked
+14:39:03 z5p t6n1A_18.2_19.4 done: done: candidates 62643555493  after S300 263971760  after S2000 63215  output 4  (hit-buffer overflow 0)
+14:39:03 z5p t4n3A_18.2_20.4364 start
+14:40:55 z5p t5n2B_18.2_20.4364 done: done: candidates 1188088593782  after S300 4063024111  after S2000 945773  output 74  (hit-buffer overflow 0)
+14:40:55 z5p t2n3B_16.8_18.2 start
+14:41:29 rankstream /root/ecrank-work/z5p/t6n1A_18.2_19.4 finished: 4 ranked
+14:42:05 rankstream /root/ecrank-work/z5p/t6n2A_18.2_20.4364 finished: 7 ranked
+14:42:56 rankstream /root/ecrank-work/z5p/t5n3A_18.2_20.4364 finished: 29 ranked
+14:43:02 z5p paused t3n3/B and t4n2/B (SIGSTOP) to give the GPU to the rich classes of queue2; resume_poor.sh resumes them when queue2 is empty
+14:48:46 rankstream /root/ecrank-work/z5p/t4n3B_18.2_20.4364 finished: 156 ranked
+14:57:03 z5p queue3 started (kubg_div KUB_DIVS=4,9,5 <=> 180 | pq; equivalence test vs original kubg + filter: identical output); t3n3/B, t4n2/B stay paused (their 180-subsets are covered by the t3n2/B, t4n1/B DIVS shells)
+14:57:03 z5p d4x9x5_t2n3B_18.2_20.4364 start
+14:57:19 rankstream /root/ecrank-work/z5p/t5n2B_18.2_20.4364 finished: 74 ranked
+14:57:49 z5p t4n3A_18.2_20.4364 done: done: candidates 1860077236288  after S300 5445982869  after S2000 1306031  output 176  (hit-buffer overflow 0)
+14:57:49 z5p t5n2A_18.5_19.5 start
+14:58:42 z5p t5n2A_18.5_19.5 done: done: candidates 150209937377  after S300 509309469  after S2000 119613  output 24  (hit-buffer overflow 0)
+14:58:42 z5p t7n0B_18.2_20.4364 start
+14:59:04 z5p t7n0B_18.2_20.4364 done: done: candidates 1392378783  after S300 6837103  after S2000 1549  output 0  (hit-buffer overflow 0)
+14:59:04 z5p t7n0A_18.2_20.4364 start
+14:59:13 z5p equivalence test 2 (dense role A t6, KUB_DIVS=4,9,5, q 1e8..1.3e8): identical (459 lines; 1/116 of the candidates). DIVS shells after the first use cuts 8/21/31, S700 exit 12, S1e5 >= 48
+14:59:42 rankstream /root/ecrank-work/z5p/t7n0B_18.2_20.4364 finished:  ranked
+14:59:54 z5p t7n0A_18.2_20.4364 done: done: candidates 32783248874  after S300 165903754  after S2000 40659  output 0  (hit-buffer overflow 0)
+14:59:54 z5p t6n0B_18.2_20.4364 start
+15:00:04 rankstream /root/ecrank-work/z5p/t7n0A_18.2_20.4364 finished:  ranked
+15:00:16 errfix9 loop started (every 5 min): rows with lb=-1 (ellrank error, e.g. stack > 8 GB) re-ranked with a 24 GB stack; the first one (319840070/284664289, H 20.354, w=+1) is rank 6
+15:01:23 rankstream /root/ecrank-work/z5p/t5n2A_18.5_19.5 finished: 24 ranked
+15:01:51 z5p queue1 will stop after t2n3B_16.8_18.2 (STOPQ); queue2 trimmed (t5n1/A unrestricted dropped): low-yield unrestricted classes are replaced by KUB_DIVS shells
+15:02:06 z5p d4x9x5_t4n2A_18.2_20.4364 start
+15:07:55 errfix9 pass: 2 curves re-ranked with a 24 GB stack; found now 0
+15:08:29 z5p d4x9x5_t4n2A_18.2_20.4364 done: done: candidates 434212004875  after S300 1512421101  after S2000 520444  output 249  (hit-buffer overflow 0)
+15:08:29 z5p d4x9x5_t2n3A_18.2_20.4364 start
+15:09:42 correction: lb=-1 rows are wall-clock TMAX=60 timeouts under CPU sharing (not stack); new shells use rankstream2.sh (TMAX 600); errfix9 uses rank.gp TMAX 1800 every 60 s
+15:13:48 errfix9 pass: 4 curves re-ranked (TMAX 1800); unresolved 0; found now 0
+15:15:15 z5p realized yields: d180 t4n2/A 9 r8 + 108 r7 from 4.3e11 cand in 6 min (18 r7/min, 1.5 r8/min; unrestricted t4n2/B: 0.28/0.28 per min); T=2 DIVS shells are weak (d180 t2n3/B 1.65 r7/min, 0.06 r8/min) -> paused d180 t2n3/B and t2n3/A (SIGSTOP), queue3/queue4 stopped; queue5/queue6 run T>=4 DIVS shells
+15:15:21 z5p d4x9x5_t5n0B_18.2_20.4364 start
+15:15:22 z5p d4x9x5_t5n0A_18.2_20.4364 start
+15:17:19 rankstream /root/ecrank-work/z5p/d4x9x5_t4n2A_18.2_20.4364 finished: 249 ranked
+15:18:51 z5p t6n0B_18.2_20.4364 done: done: candidates 1909724528974  after S300 10817198250  after S2000 3036594  output 29  (hit-buffer overflow 0)
+15:18:51 z5p t6n0A_18.2_20.4364 start
+15:18:52 errfix9 pass: 4 curves re-ranked (TMAX 1800); unresolved 0; found now 0
+15:20:19 rankstream /root/ecrank-work/z5p/t6n0B_18.2_20.4364 finished: 29 ranked
+15:21:08 z5p d4x9x5_t6n0B_18.2_20.4364 start
+15:21:08 z5p t6n0A_18.2_20.4364 done: 
+15:21:08 z5p queue2 empty
+15:21:10 z5p t6n0/B unrestricted: 1.9e12 cand, 29 out, 0 r8 (dense T=6 is poor) -> t6n0/A unrestricted killed after ~2 min; queue7: d180 t6n0/B, t6n0/A
+15:21:32 z5p d4x9x5_t6n0B_18.2_20.4364 done: done: candidates 15600608287  after S300 60130326  after S2000 20972  output 4  (hit-buffer overflow 0)
+15:21:32 z5p d4x9x5_t6n0A_18.2_20.4364 start
+15:21:54 z5p d4x9x5_t3n3B_18.2_20.4364 start
+15:21:55 z5p d4x9x5_t4n1A_18.2_20.4364 start
+15:21:57 z5p reorder by class richness k=T+n (t6n0/B dense was poor, t4n2/A d180 rich): queue5/6 stop after t5n0/B,A; queue8 (B: t3n3, t4n1, t3n2, t4n0, t3n1) and queue9 (A: t4n1, t3n2, t4n0, t3n3), all 180|pq
+15:22:07 z5p d4x9x5_t6n0A_18.2_20.4364 done: done: candidates 26922960169  after S300 115572317  after S2000 40816  output 17  (hit-buffer overflow 0)
+15:22:07 z5p queue7 empty
+15:22:17 rankstream /root/ecrank-work/z5p/t6n0A_18.2_20.4364 finished: 5 ranked
+15:22:30 rankstream /root/ecrank-work/z5p/t4n3A_18.2_20.4364 finished: 176 ranked
+15:22:46 errfix9 pass: 6 curves re-ranked (TMAX 1800); unresolved 0; found now 0
+15:23:17 rankstream /root/ecrank-work/z5p/d4x9x5_t6n0B_18.2_20.4364 finished: 4 ranked
+15:24:39 rankstream /root/ecrank-work/z5p/d4x9x5_t6n0A_18.2_20.4364 finished: 17 ranked
+15:26:43 z5p d4x9x5_t5n0A_18.2_20.4364 done: done: candidates 653108766406  after S300 3707968121  after S2000 1477551  output 143  (hit-buffer overflow 0)
+15:27:12 z5p d4x9x5_t5n0B_18.2_20.4364 done: done: candidates 623715983562  after S300 3409864646  after S2000 1358597  output 97  (hit-buffer overflow 0)
+15:27:50 z5p d4x9x5_t4n2B_18.2_20.4364 start
+15:27:52 z5p d180 t5n0/A done (6.5e11, 143 out), t5n0/B done (6.2e11, 97 out); queue10: d180 t4n2/B, then t4n2 A/B with 72|pq (8,9)
+15:29:31 rankstream /root/ecrank-work/z5p/d4x9x5_t5n0A_18.2_20.4364 finished: 143 ranked
+15:30:46 z5p d4x9x5_t4n2B_18.2_20.4364 done: done: candidates 448165572000  after S300 1595952920  after S2000 546161  output 213  (hit-buffer overflow 0)
+15:30:46 z5p d8x9_t4n2A_18.2_20.4364 start
+15:31:08 rankstream /root/ecrank-work/z5p/d4x9x5_t5n0B_18.2_20.4364 finished: 97 ranked
+15:36:04 z5p d8x9_t4n2A_18.2_20.4364 done: done: candidates 603629875307  after S300 2854702457  after S2000 1192092  output 301  (hit-buffer overflow 0)
+15:36:04 z5p d8x9_t4n2B_18.2_20.4364 start
+15:36:41 z5p d4x9x5_t4n1A_18.2_20.4364 done: done: candidates 2849792779307  after S300 13451625324  after S2000 4948179  output 532  (hit-buffer overflow 0)
+15:36:41 z5p d4x9x5_t3n2A_18.2_20.4364 start
+15:39:32 z5p d8x9_t4n2B_18.2_20.4364 done: done: candidates 619482807125  after S300 2968775975  after S2000 1244840  output 270  (hit-buffer overflow 0)
+15:39:32 z5p queue10 empty
+15:41:54 rankstream /root/ecrank-work/z5p/d4x9x5_t4n2B_18.2_20.4364 finished: 213 ranked
+15:47:06 rankstream /root/ecrank-work/z5p/d8x9_t4n2A_18.2_20.4364 finished: 301 ranked
+15:48:19 z5p t2n3B_16.8_18.2 done: done: candidates 2718189666488  after S300 10607857846  after S2000 3082486  output 206  (hit-buffer overflow 0)
+15:48:22 rankstream /root/ecrank-work/z5p/t2n3B_16.8_18.2 finished: 206 ranked
+15:49:44 z5p d4x9x5_t5n1B_19.4_20.4364 start
+15:49:54 rankstream /root/ecrank-work/z5p/d4x9x5_t4n1A_18.2_20.4364 finished: 532 ranked
+15:50:24 z5p d4x9x5_t5n1B_19.4_20.4364 done: done: candidates 168177359161  after S300 682574250  after S2000 230118  output 40  (hit-buffer overflow 0)
+15:50:24 z5p d8x9_t3n3B_18.2_20.4364 start
+15:51:27 rankstream /root/ecrank-work/z5p/d8x9_t4n2B_18.2_20.4364 finished: 270 ranked
+15:53:36 z5p d4x9x5_t3n3B_18.2_20.4364 done: done: candidates 542759872522  after S300 1596415575  after S2000 562361  output 267  (hit-buffer overflow 0)
+15:53:36 z5p d4x9x5_t4n1B_18.2_20.4364 start
+15:53:41 rankstream /root/ecrank-work/z5p/d4x9x5_t3n3B_18.2_20.4364 finished: 267 ranked
+15:54:05 rankstream /root/ecrank-work/z5p/d4x9x5_t5n1B_19.4_20.4364 finished: 40 ranked
+16:01:17 z5p d4x9x5_t3n2B_18.2_20.4364 start
+16:01:19 z5p GB10/rental split: queue8 stops after d180 t4n1B (STOPQ8); queue12 = its rest (d180 t3n2B, t4n0B full range; t3n1B capped at 19.6) + the low bands [18.2,19.6) of every rental class (rental instance 64262346 takes [19.6,20.4364): rq1 72|pq, rq2 225|pq, rq3 180|pq + 225|pq)
+16:06:59 z5p d4x9x5_t4n1B_18.2_20.4364 done: done: candidates 2933504447207  after S300 14126560388  after S2000 5225468  output 465  (hit-buffer overflow 0)
+16:07:37 z5p d8x9_t3n3A_18.2_19.6 start
+16:11:57 z5p d4x9x5_t4n0A_18.2_20.4364 start
+16:11:57 z5p d4x9x5_t4n0A_18.2_20.4364 done: skipped (low-yield class: T<=3 with N<=2 or N=0 supersets; deprioritized)
+16:11:57 z5p d4x9x5_t4n0B_18.2_20.4364 start
+16:11:57 z5p d4x9x5_t4n0B_18.2_20.4364 done: skipped (low-yield class: T<=3 with N<=2 or N=0 supersets; deprioritized)
+16:11:57 z5p d4x9x5_t3n1B_18.2_19.6 start
+16:11:57 z5p d4x9x5_t3n1B_18.2_19.6 done: skipped (low-yield class: T<=3 with N<=2 or N=0 supersets; deprioritized)
+16:11:57 z5p d8x9_t3n2A_18.2_19.6 start
+16:11:57 z5p d8x9_t3n2A_18.2_19.6 done: skipped (low-yield class: T<=3 with N<=2 or N=0 supersets; deprioritized)
+16:11:57 z5p d8x9_t3n2B_18.2_19.6 start
+16:11:57 z5p d8x9_t3n2B_18.2_19.6 done: skipped (low-yield class: T<=3 with N<=2 or N=0 supersets; deprioritized)
+16:11:57 z5p d8x9_t4n0A_18.2_19.6 start
+16:11:57 z5p d8x9_t4n0A_18.2_19.6 done: skipped (low-yield class: T<=3 with N<=2 or N=0 supersets; deprioritized)
+16:11:57 z5p d8x9_t4n0B_18.2_19.6 start
+16:11:57 z5p d8x9_t4n0B_18.2_19.6 done: skipped (low-yield class: T<=3 with N<=2 or N=0 supersets; deprioritized)
+16:11:57 z5p d8x9_t3n1B_18.2_19.6 start
+16:11:57 z5p d8x9_t3n1B_18.2_19.6 done: skipped (low-yield class: T<=3 with N<=2 or N=0 supersets; deprioritized)
+16:11:57 z5p d4x9x5_t3n1A_18.2_19.6 start
+16:11:57 z5p d4x9x5_t3n1A_18.2_19.6 done: skipped (low-yield class: T<=3 with N<=2 or N=0 supersets; deprioritized)
+16:11:57 z5p d4x9x5_t2n2A_18.2_19.6 start
+16:11:57 z5p d4x9x5_t2n2A_18.2_19.6 done: skipped (low-yield class: T<=3 with N<=2 or N=0 supersets; deprioritized)
+16:11:57 z5p d4x9x5_t2n2B_18.2_19.6 start
+16:11:57 z5p d4x9x5_t2n2B_18.2_19.6 done: skipped (low-yield class: T<=3 with N<=2 or N=0 supersets; deprioritized)
+16:11:57 z5p d9x25_t3n2A_18.2_19.6 start
+16:11:57 z5p d9x25_t3n2A_18.2_19.6 done: skipped (low-yield class: T<=3 with N<=2 or N=0 supersets; deprioritized)
+16:11:57 z5p d9x25_t3n2B_18.2_19.6 start
+16:11:57 z5p d9x25_t3n2B_18.2_19.6 done: skipped (low-yield class: T<=3 with N<=2 or N=0 supersets; deprioritized)
+16:11:57 z5p d4x9x5_t3n2B_18.2_20.4364 done: 
+16:11:57 z5p d8x9_t4n1B_18.2_19.6 start
+16:11:57 z5p d4x9x5_t3n2A_18.2_20.4364 done: 
+16:11:57 z5p d4x9x5_t3n3A_18.2_20.4364 start
+16:11:57 z5p deprioritized weak classes (T<=3 with N<=2, N=0 supersets t4n0/t3n1, t2n2): d180 t3n2 A/B yielded 1.6 and 0 r8 per 1e12 vs 13-25 for t4n2/t3n3/t5n1; killed d180 t3n2A (5.1e12 cand, 8 r8) and t3n2B (2.1e12, 0 r8); same skip on the rental
+16:12:30 z5p t3n3 done:  cand,  out
+16:12:30 z5p t4n2B_18.2_20.4364 done: 
+16:12:31 z5p d4x9x5_t2n3B_18.2_20.4364 done: 
+16:12:31 z5p d4x9x5_t2n3A_18.2_20.4364 done: 
+16:12:33 z5p killed the 4 paused shells: plain t3n3B (zereraz cuts, q<76.7M) and t4n2B (q<66.1M) -> their top bands now run plain on the rental (rq5), low bands to be redone plain on the GB10; d180 t2n3 A/B (weak class, 2.3 r8 per 1e12)
+16:12:41 rankstream /root/ecrank-work/z5p/t3n3 finished: 33 ranked
+16:13:23 rankstream /root/ecrank-work/z5p/t4n2B_18.2_20.4364 finished: 20 ranked
+16:13:28 rankstream /root/ecrank-work/z5p/d4x9x5_t2n3B_18.2_20.4364 finished: 63 ranked
+16:13:30 rankstream /root/ecrank-work/z5p/d4x9x5_t2n3A_18.2_20.4364 finished:  ranked
+16:15:48 z5p d8x9_t4n1B_18.2_19.6 done: done: candidates 736811470691  after S300 4705694575  after S2000 2167007  output 216  (hit-buffer overflow 0)
+16:15:48 z5p d9x25_t4n2B_18.2_19.6 start
+16:16:39 z5p d9x25_t4n2B_18.2_19.6 done: done: candidates 49302337993  after S300 177658629  after S2000 61974  output 45  (hit-buffer overflow 0)
+16:16:39 z5p d9x25_t4n2A_18.2_19.6 start
+16:16:41 z5p d8x9_t3n3B_18.2_20.4364 done: done: candidates 754199190366  after S300 3056073798  after S2000 1305000  output 318  (hit-buffer overflow 0)
+16:16:41 z5p t6n1A_19.4_20.4364 start
+16:17:27 rankstream /root/ecrank-work/z5p/d8x9_t3n3B_18.2_20.4364 finished: 318 ranked
+16:19:02 z5p d9x25_t4n2A_18.2_19.6 done: done: candidates 48736108951  after S300 175933200  after S2000 62487  output 55  (hit-buffer overflow 0)
+16:19:02 z5p d9x25_t3n3B_18.2_19.6 start
+16:19:20 rankstream /root/ecrank-work/z5p/d4x9x5_t4n1B_18.2_20.4364 finished: 465 ranked
+16:20:11 rankstream /root/ecrank-work/z5p/d9x25_t4n2B_18.2_19.6 finished: 45 ranked
+16:20:39 z5p t6n1A_19.4_20.4364 done: done: candidates 440954453094  after S300 1802738615  after S2000 425400  output 11  (hit-buffer overflow 0)
+16:20:39 z5p d8x9_t5n1B_19.4_20.4364 start
+16:22:02 z5p d8x9_t5n1B_19.4_20.4364 done: done: candidates 235577898169  after S300 1320106977  after S2000 555220  output 53  (hit-buffer overflow 0)
+16:22:02 z5p d8x9_t5n0A_18.2_20.4364 start
+16:23:12 rankstream /root/ecrank-work/z5p/d9x25_t4n2A_18.2_19.6 finished: 55 ranked
+16:24:01 rankstream /root/ecrank-work/z5p/t6n1A_19.4_20.4364 finished: 11 ranked
+16:25:56 rankstream /root/ecrank-work/z5p/d8x9_t4n1B_18.2_19.6 finished: 216 ranked
+16:26:02 rankstream /root/ecrank-work/z5p/d4x9x5_t3n2A_18.2_20.4364 finished: 856 ranked
+16:27:39 rankstream /root/ecrank-work/z5p/d4x9x5_t3n2B_18.2_20.4364 finished: 555 ranked
+16:27:47 rankstream /root/ecrank-work/z5p/d8x9_t5n1B_19.4_20.4364 finished: 53 ranked
+16:39:14 z5p d9x25_t3n3B_18.2_19.6 done: done: candidates 58275102102  after S300 172538241  after S2000 62700  output 46  (hit-buffer overflow 0)
+16:39:14 z5p d9x25_t3n3A_18.2_19.6 start
+16:39:18 z5p d8x9_t5n0A_18.2_20.4364 done: done: candidates 895405530542  after S300 6642884140  after S2000 3296387  output 220  (hit-buffer overflow 0)
+16:39:18 z5p d8x9_t5n0B_18.2_20.4364 start
+16:39:54 rankstream /root/ecrank-work/z5p/d9x25_t3n3B_18.2_19.6 finished: 46 ranked
+16:41:05 rankstream /root/ecrank-work/z5p/d8x9_t5n0A_18.2_20.4364 finished: 220 ranked
+16:47:49 z5p d8x9_t3n3A_18.2_19.6 done: done: candidates 134853739007  after S300 548298837  after S2000 237890  output 114  (hit-buffer overflow 0)
+16:47:49 z5p d9x25_t5n0A_18.2_19.6 start
+16:48:41 z5p d9x25_t5n0A_18.2_19.6 done: done: candidates 66486108585  after S300 358117687  after S2000 142809  output 34  (hit-buffer overflow 0)
+16:48:41 z5p d9x25_t4n1A_18.2_19.6 start
+16:48:45 rankstream /root/ecrank-work/z5p/d8x9_t3n3A_18.2_19.6 finished: 114 ranked
+16:50:22 rankstream /root/ecrank-work/z5p/d9x25_t5n0A_18.2_19.6 finished: 34 ranked
+16:50:44 z5p d9x25_t4n1A_18.2_19.6 done: done: candidates 318602123979  after S300 1551797256  after S2000 578178  output 109  (hit-buffer overflow 0)
+16:50:44 z5p d9x25_t5n1A_18.2_19.6 start
+16:50:55 z5p d9x25_t5n1A_18.2_19.6 done: done: candidates 20060492933  after S300 79527381  after S2000 27333  output 27  (hit-buffer overflow 0)
+16:50:55 z5p queue13 empty
+16:53:10 rankstream /root/ecrank-work/z5p/d9x25_t5n1A_18.2_19.6 finished: 27 ranked
+16:53:14 rankstream /root/ecrank-work/z5p/d9x25_t4n1A_18.2_19.6 finished: 109 ranked
+16:55:21 z5p d8x9_t5n0B_18.2_20.4364 done: done: candidates 873704021215  after S300 6437187137  after S2000 3211770  output 130  (hit-buffer overflow 0)
+16:55:21 z5p d8x9_t4n1A_18.2_20.4364 start
+16:57:33 rankstream /root/ecrank-work/z5p/d8x9_t5n0B_18.2_20.4364 finished: 130 ranked
+17:13:11 z5p d8x9_t4n1A_18.2_20.4364 done: done: candidates 3961509429093  after S300 24826077567  after S2000 11263737  output 745  (hit-buffer overflow 0)
+17:13:11 z5p d4x9x5_t5n1A_18.2_19.4 start
+17:13:19 z5p d4x9x5_t5n1A_18.2_19.4 done: done: candidates 23043972274  after S300 95512031  after S2000 33229  output 38  (hit-buffer overflow 0)
+17:13:19 z5p d4x9x5_t5n1A_19.4_20.4364 start
+17:14:01 z5p d4x9x5_t5n1A_19.4_20.4364 done: done: candidates 176075558835  after S300 744058600  after S2000 252571  output 60  (hit-buffer overflow 0)
+17:14:01 z5p queue11 empty
+17:16:17 rankstream /root/ecrank-work/z5p/d4x9x5_t5n1A_18.2_19.4 finished: 38 ranked
+17:17:24 rankstream /root/ecrank-work/z5p/d4x9x5_t5n1A_19.4_20.4364 finished: 60 ranked
+17:17:38 rankstream /root/ecrank-work/z5p/d8x9_t4n1A_18.2_20.4364 finished: 745 ranked
+17:17:50 z5p d9x25_t3n3A_18.2_19.6 done: done: candidates 57631664321  after S300 169311763  after S2000 61798  output 47  (hit-buffer overflow 0)
+17:17:50 z5p d9x25_t5n0B_18.2_19.6 start
+17:18:22 z5p d9x25_t5n0B_18.2_19.6 done: done: candidates 55297189824  after S300 278176132  after S2000 113140  output 18  (hit-buffer overflow 0)
+17:18:22 z5p d9x25_t4n1B_18.2_19.6 start
+17:18:42 rankstream /root/ecrank-work/z5p/d9x25_t3n3A_18.2_19.6 finished: 47 ranked
+17:19:35 z5p d9x25_t4n1B_18.2_19.6 done: done: candidates 324029743907  after S300 1582076109  after S2000 585525  output 91  (hit-buffer overflow 0)
+17:19:35 z5p d8x9_t5n1A_18.2_19.6 start
+17:19:46 z5p d8x9_t5n1A_18.2_19.6 done: done: candidates 49085648538  after S300 276726905  after S2000 117706  output 51  (hit-buffer overflow 0)
+17:19:46 z5p d9x25_t5n1B_18.2_19.6 start
+17:19:53 z5p d9x25_t5n1B_18.2_19.6 done: done: candidates 16377019408  after S300 60718919  after S2000 21454  output 16  (hit-buffer overflow 0)
+17:19:53 z5p queue12 empty
+17:20:07 rankstream /root/ecrank-work/z5p/d9x25_t5n0B_18.2_19.6 finished: 18 ranked
+17:20:52 z5p t5n1A_18.2_19.6 start
+17:20:55 z5p t5n1B_19.4_19.6 start
+17:21:32 z5p t5n2A_18.2_18.5 start
+17:21:32 z5p t5n2A_18.2_18.5 done: skipped (deferred: plain low band, DIVS tiers first)
+17:21:32 z5p t5n2A_19.5_19.6 start
+17:21:32 z5p t5n2A_19.5_19.6 done: skipped (deferred: plain low band, DIVS tiers first)
+17:21:32 z5p t4n2B_18.2_19.6 start
+17:21:32 z5p t4n2B_18.2_19.6 done: skipped (deferred: plain low band, DIVS tiers first)
+17:21:32 z5p t4n2A_18.2_19.6 start
+17:21:32 z5p t4n2A_18.2_19.6 done: skipped (deferred: plain low band, DIVS tiers first)
+17:21:32 z5p t3n3B_18.2_19.6 start
+17:21:32 z5p t3n3B_18.2_19.6 done: skipped (deferred: plain low band, DIVS tiers first)
+17:21:32 z5p t3n3A_18.2_19.6 start
+17:21:32 z5p t3n3A_18.2_19.6 done: skipped (deferred: plain low band, DIVS tiers first)
+17:22:17 rankstream /root/ecrank-work/z5p/d9x25_t5n1B_18.2_19.6 finished: 16 ranked
+17:22:20 rankstream /root/ecrank-work/z5p/d8x9_t5n1A_18.2_19.6 finished: 51 ranked
+17:22:34 rankstream /root/ecrank-work/z5p/d9x25_t4n1B_18.2_19.6 finished: 91 ranked
+17:23:41 z5p t5n1B_19.4_19.6 done: done: candidates 598546857793  after S300 2770017229  after S2000 707551  output 13  (hit-buffer overflow 0)
+17:23:41 z5p d4x25_t5n1B_18.2_19.6 start
+17:23:55 z5p d4x25_t5n1B_18.2_19.6 done: done: candidates 34487559296  after S300 185096947  after S2000 67604  output 28  (hit-buffer overflow 0)
+17:23:55 z5p d4x25_t5n1A_18.2_19.6 start
+17:24:11 z5p d4x25_t5n1A_18.2_19.6 done: done: candidates 42833673766  after S300 241271139  after S2000 86668  output 32  (hit-buffer overflow 0)
+17:24:11 z5p d4x25_t4n2B_18.2_19.6 start
+17:24:50 rankstream /root/ecrank-work/z5p/t5n1B_19.4_19.6 finished: 13 ranked
+17:25:12 z5p d4x25_t4n2B_18.2_19.6 done: done: candidates 100619459164  after S300 479916281  after S2000 173522  output 70  (hit-buffer overflow 0)
+17:25:12 z5p d4x25_t4n2A_18.2_19.6 start
+17:26:56 rankstream /root/ecrank-work/z5p/d4x25_t5n1B_18.2_19.6 finished: 28 ranked
+17:27:01 rankstream /root/ecrank-work/z5p/d4x25_t5n1A_18.2_19.6 finished: 32 ranked
+17:27:18 z5p d4x25_t4n2A_18.2_19.6 done: done: candidates 94220114974  after S300 438223720  after S2000 160253  output 77  (hit-buffer overflow 0)
+17:27:18 z5p d4x25_t3n3B_18.2_19.6 start
+17:27:31 rankstream /root/ecrank-work/z5p/d4x25_t4n2B_18.2_19.6 finished: 70 ranked
+17:28:08 z5p t5n1A_18.2_19.6 done: done: candidates 1579496058071  after S300 7234341063  after S2000 1829897  output 84  (hit-buffer overflow 0)
+17:28:09 z5p d4x25_t3n3A_18.2_19.6 start
+17:29:30 rankstream /root/ecrank-work/z5p/d4x25_t4n2A_18.2_19.6 finished: 77 ranked
+17:29:55 rankstream /root/ecrank-work/z5p/t5n1A_18.2_19.6 finished: 84 ranked
+17:32:57 z5p d4x9x5_t3n3A_18.2_20.4364 done: done: candidates 545953433851  after S300 1613291701  after S2000 564511  output 260  (hit-buffer overflow 0)
+17:32:57 z5p queue9 empty
+17:33:22 rankstream /root/ecrank-work/z5p/d4x9x5_t3n3A_18.2_20.4364 finished: 260 ranked
+17:41:22 z5p d4x25_t3n3B_18.2_19.6 done: done: candidates 115048241474  after S300 453306358  after S2000 168498  output 87  (hit-buffer overflow 0)
+17:41:22 z5p d4x25_t5n0A_18.2_19.6 start
+17:41:40 rankstream /root/ecrank-work/z5p/d4x25_t3n3B_18.2_19.6 finished: 87 ranked
+17:43:06 z5p d4x25_t5n0A_18.2_19.6 done: done: candidates 142144390979  after S300 1060343019  after S2000 446370  output 44  (hit-buffer overflow 0)
+17:43:06 z5p d4x25_t5n0B_18.2_19.6 start
+17:44:33 z5p d4x25_t5n0B_18.2_19.6 done: done: candidates 116659651188  after S300 834740274  after S2000 356886  output 38  (hit-buffer overflow 0)
+17:44:33 z5p d4x25_t4n1A_18.2_19.6 start
+17:45:04 rankstream /root/ecrank-work/z5p/d4x25_t5n0A_18.2_19.6 finished: 44 ranked
+17:46:50 z5p d4x25_t4n1A_18.2_19.6 done: done: candidates 615976002891  after S300 3823168793  after S2000 1500367  output 172  (hit-buffer overflow 0)
+17:46:50 z5p d4x25_t4n1B_18.2_19.6 start
+17:47:18 rankstream /root/ecrank-work/z5p/d4x25_t5n0B_18.2_19.6 finished: 38 ranked
+17:50:05 z5p d4x25_t4n1B_18.2_19.6 done: done: candidates 657097478095  after S300 4172743633  after S2000 1635284  output 153  (hit-buffer overflow 0)
+17:50:05 z5p d16x5_t5n1B_18.2_19.6 start
+17:50:16 z5p d16x5_t5n1B_18.2_19.6 done: done: candidates 45208005267  after S300 246710818  after S2000 89835  output 18  (hit-buffer overflow 0)
+17:50:16 z5p d16x5_t5n1A_18.2_19.6 start
+17:50:25 rankstream /root/ecrank-work/z5p/d4x25_t4n1A_18.2_19.6 finished: 172 ranked
+17:50:30 z5p d16x5_t5n1A_18.2_19.6 done: done: candidates 52932314916  after S300 289620742  after S2000 104597  output 34  (hit-buffer overflow 0)
+17:50:30 z5p d16x5_t4n2B_18.2_19.6 start
+17:51:14 z5p d16x5_t4n2B_18.2_19.6 done: done: candidates 124523779031  after S300 587925482  after S2000 211755  output 75  (hit-buffer overflow 0)
+17:51:14 z5p d16x5_t4n2A_18.2_19.6 start
+17:52:29 rankstream /root/ecrank-work/z5p/d4x25_t4n1B_18.2_19.6 finished: 153 ranked
+17:52:32 rankstream /root/ecrank-work/z5p/d16x5_t5n1B_18.2_19.6 finished: 18 ranked
+17:52:39 z5p d16x5_t4n2A_18.2_19.6 done: done: candidates 117549608810  after S300 549386715  after S2000 199061  output 81  (hit-buffer overflow 0)
+17:52:39 z5p d16x5_t3n3B_18.2_19.6 start
+17:53:10 rankstream /root/ecrank-work/z5p/d16x5_t5n1A_18.2_19.6 finished: 34 ranked
+17:54:17 rankstream /root/ecrank-work/z5p/d16x5_t4n2B_18.2_19.6 finished: 75 ranked
+17:55:33 rankstream /root/ecrank-work/z5p/d16x5_t4n2A_18.2_19.6 finished: 81 ranked
+17:58:12 z5p d4x25_t3n3A_18.2_19.6 done: done: candidates 116315287333  after S300 460944278  after S2000 169502  output 98  (hit-buffer overflow 0)
+17:58:12 z5p d16x5_t3n3A_18.2_19.6 start
+17:59:00 rankstream /root/ecrank-work/z5p/d4x25_t3n3A_18.2_19.6 finished: 98 ranked
+18:02:33 z5p t4n2B_18.2_19.6_q66124884 start
+18:02:36 z5p t3n3B_18.2_19.6_q76737742 start
+18:03:31 z5p d16x5_t3n3B_18.2_19.6 done: done: candidates 143951177419  after S300 568657357  after S2000 212106  output 105  (hit-buffer overflow 0)
+18:04:13 rankstream /root/ecrank-work/z5p/d16x5_t3n3B_18.2_19.6 finished: 105 ranked
+18:05:30 z5p t4n2B_18.2_19.6_q66124884 done: done: candidates 1020663139527  after S300 4040184293  after S2000 1029246  output 37  (hit-buffer overflow 0)
+18:05:30 z5p queue15 empty
+18:08:11 rankstream /root/ecrank-work/z5p/t4n2B_18.2_19.6_q66124884 finished: 37 ranked
+18:11:18 z5p t5n0B_16.8_18.2 start
+18:13:39 z5p t3n3B_18.2_19.6_q76737742 done: done: candidates 877740070716  after S300 2982657076  after S2000 778288  output 29  (hit-buffer overflow 0)
+18:13:39 z5p t5n0A_16.8_18.2 start
+18:13:45 rankstream /root/ecrank-work/z5p/t3n3B_18.2_19.6_q76737742 finished: 29 ranked
+18:17:03 z5p t5n0A_16.8_18.2 done: done: candidates 341434323305  after S300 2094332823  after S2000 641150  output 36  (hit-buffer overflow 0)
+18:17:03 z5p t6n0B_16.8_18.2 start
+18:17:10 z5p t6n0B_16.8_18.2 done: done: candidates 5645206821  after S300 32741339  after S2000 8919  output 0  (hit-buffer overflow 0)
+18:17:10 z5p t6n0A_16.8_18.2 start
+18:17:23 z5p t6n0A_16.8_18.2 done: done: candidates 19219146646  after S300 110859908  after S2000 31390  output 4  (hit-buffer overflow 0)
+18:17:23 z5p t7n0B_16.8_18.2 start
+18:17:24 z5p t7n0B_16.8_18.2 done: done: candidates 0  after S300 0  after S2000 0  output 0  (hit-buffer overflow 0)
+18:17:24 z5p t7n0A_16.8_18.2 start
+18:17:26 z5p t7n0A_16.8_18.2 done: done: candidates 0  after S300 0  after S2000 0  output 0  (hit-buffer overflow 0)
+18:17:26 z5p t4n1B_16.8_18.2 start
+18:17:31 z5p t5n0B_16.8_18.2 done: done: candidates 408033568038  after S300 2582972356  after S2000 812829  output 17  (hit-buffer overflow 0)
+18:17:31 z5p t4n1A_16.8_18.2 start
+18:17:46 rankstream /root/ecrank-work/z5p/t5n0B_16.8_18.2 finished: 17 ranked
+18:18:03 rankstream /root/ecrank-work/z5p/t6n0B_16.8_18.2 finished:  ranked
+18:18:16 rankstream /root/ecrank-work/z5p/t5n0A_16.8_18.2 finished: 36 ranked
+18:18:23 rankstream /root/ecrank-work/z5p/t7n0B_16.8_18.2 finished:  ranked
+18:18:24 rankstream /root/ecrank-work/z5p/t7n0A_16.8_18.2 finished:  ranked
+18:19:16 rankstream /root/ecrank-work/z5p/t6n0A_16.8_18.2 finished: 4 ranked
+18:22:17 z5p t4n1A_16.8_18.2 done: done: candidates 1538402223067  after S300 8109835902  after S2000 2292950  output 161  (hit-buffer overflow 0)
+18:22:17 z5p t2n3A_16.8_18.2 start
+18:23:39 z5p t4n1B_16.8_18.2 done: done: candidates 1489589789775  after S300 7822204858  after S2000 2203174  output 122  (hit-buffer overflow 0)
+18:23:39 z5p t3n2B_16.8_18.2 start
+18:24:41 rankstream /root/ecrank-work/z5p/t4n1A_16.8_18.2 finished: 161 ranked
+18:25:24 rankstream /root/ecrank-work/z5p/t4n1B_16.8_18.2 finished: 122 ranked
+18:31:42 z5p d16x5_t3n3A_18.2_19.6 done: done: candidates 145545454844  after S300 576499163  after S2000 211716  output 95  (hit-buffer overflow 0)
+18:32:06 rankstream /root/ecrank-work/z5p/d16x5_t3n3A_18.2_19.6 finished: 95 ranked
+18:33:51 z5p t3n2B_16.8_18.2 done: done: candidates 2928392319781  after S300 13337503981  after S2000 3776301  output 264  (hit-buffer overflow 0)
+18:33:51 z5p t3n2A_16.8_18.2 start
+18:34:54 rankstream /root/ecrank-work/z5p/t3n2B_16.8_18.2 finished: 264 ranked
+18:44:39 z5p t3n2A_16.8_18.2 done: done: candidates 2916985405856  after S300 13306687276  after S2000 3783372  output 284  (hit-buffer overflow 0)
+18:44:39 z5p t4n0B_16.8_18.2 start
+18:45:46 rankstream /root/ecrank-work/z5p/t3n2A_16.8_18.2 finished: 284 ranked
+19:06:31 z5p t2n3B_19.35_19.6 start
+19:06:40 z5p t2n3B_19.0_19.35 start
+19:45:24 z5p t2n3A_16.8_18.2 done: 
+19:45:26 z5p t2n2A_16.8_18.2 start
+19:45:26 z5p t2n2A_16.8_18.2 done: skipped (redundant: cell (a=2,b=2) comes from t2n2B, and (a=2,b>=3) from the role-B classes t3n2B, t4n0B, t5n0B, t6n0B, t7n0B)
+19:45:53 rankstream /root/ecrank-work/z5p/t2n3A_16.8_18.2 finished: 162 ranked
+20:10:49 z5p t2n3B_19.35_19.6 done: 
+20:10:49 z5p t2n3B_19.0_19.35 done: 
+20:11:03 z5p t5n0A_18.2_19.6_q161827534 start
+20:11:04 z5p t4n0A_16.8_18.2 start
+20:12:23 rankstream /root/ecrank-work/z5p/t2n3B_19.0_19.35 finished: 77 ranked
+20:12:46 rankstream /root/ecrank-work/z5p/t2n3B_19.35_19.6 finished: 76 ranked
+20:16:05 z5p t5n0B_18.2_19.6_q10868628 start
+20:22:00 z5p t4n0B_16.8_18.2 done: done: candidates 4165897771714  after S300 28795585020  after S2000 9854150  output 203  (hit-buffer overflow 0)
+20:23:11 rankstream /root/ecrank-work/z5p/t4n0B_16.8_18.2 finished: 203 ranked
+20:23:35 z5p t5n0A_19.6_20.4364 start
+21:08:38 z5p t4n0A_16.8_18.2 done: done: candidates 4304891467577  after S300 29873972852  after S2000 10240058  output 264  (hit-buffer overflow 0)
+21:08:38 z5p queue17 empty
+21:08:52 z5p t4n0B_18.2_19.6 start
+21:10:47 rankstream /root/ecrank-work/z5p/t4n0A_16.8_18.2 finished: 264 ranked
+21:12:59 z5p t5n0B_18.2_19.6_q10868628 done: 
+21:12:59 z5p queue18 empty
+21:12:59 z5p t5n0A_18.2_19.6_q161827534 done: 
+21:12:59 z5p queue17 empty
+21:12:59 z5p t5n0A_19.6_20.4364 done: 
+21:12:59 z5p queue19 empty
+21:13:05 z5p t3n3B_19.6_20.4364 start
+21:13:06 z5p t4n2A_19.6_20.4364 start
+21:13:07 z5p t5n1A_19.6_20.4364 start
+21:14:02 rankstream /root/ecrank-work/z5p/t5n0A_19.6_20.4364 finished: 39 ranked
+21:14:33 rankstream /root/ecrank-work/z5p/t5n0A_18.2_19.6_q161827534 finished: 86 ranked
+21:14:43 rankstream /root/ecrank-work/z5p/t5n0B_18.2_19.6_q10868628 finished: 86 ranked
+22:04:38 z5p t5n1A_19.6_20.4364 done: done: candidates 7416574338039  after S300 34031605098  after S2000 8601212  output 185  (hit-buffer overflow 0)
+22:04:38 z5p t4n2B_19.6_20.4364_q66124884 start
+22:06:16 rankstream /root/ecrank-work/z5p/t5n1A_19.6_20.4364 finished: 185 ranked
+22:10:33 z5p t4n2A_19.6_20.4364 done: done: candidates 18048509221535  after S300 71737493509  after S2000 18309320  output 428  (hit-buffer overflow 0)
+22:10:33 z5p t5n1B_19.6_20.4364_q207549057 start
+22:12:05 z5p t5n1B_19.6_20.4364_q207549057 done: 
+22:12:05 z5p queue20 empty
+22:12:05 z5p t4n0B_18.2_19.6 done: 
+22:12:05 z5p queue19 empty
+22:12:05 z5p t4n2B_19.6_20.4364_q66124884 done: 
+22:12:05 z5p queue20 empty
+22:12:05 z5p t3n3B_19.6_20.4364 done: 
+22:12:05 z5p queue20 empty
+22:12:12 z5p t4n1B_19.6_20.4364 start
+22:12:13 z5p t2n3B_19.6_20.4364 start
+22:12:14 rankstream /root/ecrank-work/z5p/t4n2A_19.6_20.4364 finished: 428 ranked
+22:12:14 z5p t4n1A_19.6_20.4364_to350000000 start
+22:12:15 z5p t3n2B_19.6_20.4364 start
+22:12:47 rankstream /root/ecrank-work/z5p/t5n1B_19.6_20.4364_q207549057 finished: 2 ranked
+22:13:30 rankstream /root/ecrank-work/z5p/t4n0B_18.2_19.6 finished: 119 ranked
+22:14:08 rankstream /root/ecrank-work/z5p/t4n2B_19.6_20.4364_q66124884 finished: 44 ranked
+22:14:20 rankstream /root/ecrank-work/z5p/t3n3B_19.6_20.4364 finished: 326 ranked
+00:29:47 z5p t3n2B_19.6_20.4364 done: 
+00:29:47 z5p t4n0A_19.6_20.4364_to350000000 start
+00:32:08 rankstream /root/ecrank-work/z5p/t3n2B_19.6_20.4364 finished: 777 ranked
+00:58:14 z5p t4n1A_19.6_20.4364_to350000000 done: 
+00:58:14 z5p t4n0B_19.6_20.4364 start
+01:00:14 rankstream /root/ecrank-work/z5p/t4n1A_19.6_20.4364_to350000000 finished: 372 ranked
+01:36:18 z5p t4n3A_16.8_20.4364_loose start
+02:02:33 z5p t4n3A_16.8_20.4364_loose done: done: candidates 1879734798796  after S300 21190002011  after S2000 1647799  output 228  (hit-buffer overflow 0)
+02:02:33 z5p t4n3B_16.8_20.4364_loose start
+02:03:02 rankstream /root/ecrank-work/z5p/t4n3A_16.8_20.4364_loose finished: 228 ranked
+02:17:16 z5p t4n3B_16.8_20.4364_loose done: done: candidates 1861354259038  after S300 20916434337  after S2000 1613297  output 203  (hit-buffer overflow 0)
+02:17:16 z5p t5n2A_16.8_20.4364_loose start
+02:19:05 rankstream /root/ecrank-work/z5p/t4n3B_16.8_20.4364_loose finished: 203 ranked
+02:24:35 z5p t5n2A_16.8_20.4364_loose done: done: candidates 1146893708063  after S300 14707462249  after S2000 1118594  output 128  (hit-buffer overflow 0)
+02:24:35 z5p t5n2B_16.8_20.4364_loose start
+02:26:33 rankstream /root/ecrank-work/z5p/t5n2A_16.8_20.4364_loose finished: 128 ranked
+02:33:41 z5p t5n2B_16.8_20.4364_loose done: done: candidates 1204212606227  after S300 15512058319  after S2000 1186720  output 91  (hit-buffer overflow 0)
+02:33:41 z5p t6n1A_16.8_20.4364_loose start
+02:34:12 z5p t4n1B_19.6_20.4364 done: 
+02:34:12 z5p t4n0A_19.6_20.4364_to350000000 done: 
+02:34:14 rankstream /root/ecrank-work/z5p/t4n0A_19.6_20.4364_to350000000 finished: 107 ranked
+02:34:22 z5p t3n3B_16.8_18.2_loose start
+02:34:23 z5p t4n2A_16.8_18.2_loose start
+02:35:58 rankstream /root/ecrank-work/z5p/t5n2B_16.8_20.4364_loose finished: 91 ranked
+02:36:22 rankstream /root/ecrank-work/z5p/t4n1B_19.6_20.4364 finished: 438 ranked
+02:36:38 z5p t4n2A_16.8_18.2_loose done: done: candidates 233362325512  after S300 3330513135  after S2000 292324  output 94  (hit-buffer overflow 0)
+02:36:38 z5p t4n2B_16.8_18.2_loose start
+02:38:11 z5p t4n2B_16.8_18.2_loose done: done: candidates 226288282825  after S300 3219750272  after S2000 277687  output 66  (hit-buffer overflow 0)
+02:38:11 z5p t5n1A_16.8_18.2_loose start
+02:38:35 rankstream /root/ecrank-work/z5p/t4n2A_16.8_18.2_loose finished: 94 ranked
+02:39:02 z5p t5n1A_16.8_18.2_loose done: done: candidates 106053200204  after S300 1728726492  after S2000 151750  output 34  (hit-buffer overflow 0)
+02:39:02 z5p t5n1B_16.8_18.2_loose start
+02:40:34 z5p t5n1B_16.8_18.2_loose done: done: candidates 125858291600  after S300 2107837862  after S2000 191249  output 14  (hit-buffer overflow 0)
+02:40:34 z5p t6n0A_16.8_18.2_loose start
+02:40:36 rankstream /root/ecrank-work/z5p/t5n1A_16.8_18.2_loose finished: 34 ranked
+02:40:45 rankstream /root/ecrank-work/z5p/t4n2B_16.8_18.2_loose finished: 66 ranked
+02:41:08 z5p t6n0A_16.8_18.2_loose done: done: candidates 19219146646  after S300 375637530  after S2000 37110  output 5  (hit-buffer overflow 0)
+02:41:08 z5p t6n0B_16.8_18.2_loose start
+02:41:25 z5p t6n0B_16.8_18.2_loose done: done: candidates 5645206821  after S300 110857420  after S2000 10566  output 0  (hit-buffer overflow 0)
+02:41:25 z5p t3n3B_18.2_19.6_loose start
+02:42:08 rankstream /root/ecrank-work/z5p/t6n0B_16.8_18.2_loose finished:  ranked
+02:42:18 rankstream /root/ecrank-work/z5p/t5n1B_16.8_18.2_loose finished: 14 ranked
+02:42:40 rankstream /root/ecrank-work/z5p/t6n0A_16.8_18.2_loose finished: 5 ranked
+02:45:46 z5p t3n3B_16.8_18.2_loose done: done: candidates 298029260997  after S300 3734051038  after S2000 333313  output 112  (hit-buffer overflow 0)
+02:45:46 z5p t4n2A_18.2_19.6_loose start
+02:46:00 z5p t6n1A_16.8_20.4364_loose done: done: candidates 508068150854  after S300 7619216130  after S2000 602538  output 23  (hit-buffer overflow 0)
+02:46:00 z5p t6n1B_16.8_20.4364_loose start
+02:46:22 rankstream /root/ecrank-work/z5p/t3n3B_16.8_18.2_loose finished: 112 ranked
+02:47:46 rankstream /root/ecrank-work/z5p/t6n1A_16.8_20.4364_loose finished: 23 ranked
+02:58:01 z5p t6n1B_16.8_20.4364_loose done: done: candidates 472808846470  after S300 7305639091  after S2000 589686  output 11  (hit-buffer overflow 0)
+02:58:01 z5p t7n0A_16.8_20.4364_loose start
+02:58:06 rankstream /root/ecrank-work/z5p/t6n1B_16.8_20.4364_loose finished: 11 ranked
+02:59:23 z5p t7n0A_16.8_20.4364_loose done: done: candidates 32783248874  after S300 584372250  after S2000 49041  output 0  (hit-buffer overflow 0)
+02:59:23 z5p t7n0B_16.8_20.4364_loose start
+02:59:36 z5p t7n0B_16.8_20.4364_loose done: done: candidates 1392378783  after S300 24274245  after S2000 1856  output 0  (hit-buffer overflow 0)
+02:59:36 z5p queue22 empty
+02:59:53 z5p t4n2B_18.2_19.6_loose start
+03:00:01 rankstream /root/ecrank-work/z5p/t7n0A_16.8_20.4364_loose finished:  ranked
+03:00:23 rankstream /root/ecrank-work/z5p/t7n0B_16.8_20.4364_loose finished:  ranked
+03:09:11 z5p t4n2A_18.2_19.6_loose done: done: candidates 3925634790200  after S300 56230430526  after S2000 4821397  output 291  (hit-buffer overflow 0)
+03:09:11 z5p t5n1A_18.2_19.6_loose start
+03:10:39 rankstream /root/ecrank-work/z5p/t4n2A_18.2_19.6_loose finished: 291 ranked
+03:23:32 z5p t4n2B_18.2_19.6_loose done: done: candidates 3837830610494  after S300 54769982384  after S2000 4672792  output 247  (hit-buffer overflow 0)
+03:23:32 z5p t5n1B_18.2_19.6_loose start
+03:25:24 rankstream /root/ecrank-work/z5p/t4n2B_18.2_19.6_loose finished: 247 ranked
+03:27:40 z5p t5n1A_18.2_19.6_loose done: done: candidates 1579496058071  after S300 25610652066  after S2000 2201510  output 100  (hit-buffer overflow 0)
+03:27:40 z5p t6n0A_18.2_19.6_loose start
+03:29:26 rankstream /root/ecrank-work/z5p/t5n1A_18.2_19.6_loose finished: 100 ranked
+03:40:09 z5p t3n3B_18.2_19.6_loose done: done: candidates 4881606849698  after S300 61228631914  after S2000 5305940  output 289  (hit-buffer overflow 0)
+03:40:09 z5p t6n0B_18.2_19.6_loose start
+03:41:05 rankstream /root/ecrank-work/z5p/t3n3B_18.2_19.6_loose finished: 289 ranked
+03:44:44 z5p t6n0A_18.2_19.6_loose done: done: candidates 376433324269  after S300 7179546226  after S2000 697769  output 11  (hit-buffer overflow 0)
+03:44:44 z5p t3n3B_19.6_20.4364_loose start
+03:45:32 rankstream /root/ecrank-work/z5p/t6n0A_18.2_19.6_loose finished: 11 ranked
+03:50:16 z5p t6n0B_18.2_19.6_loose done: done: candidates 286429035743  after S300 5592931764  after S2000 549279  output 8  (hit-buffer overflow 0)
+03:50:16 z5p t4n2A_19.6_20.4364_loose start
+03:50:45 rankstream /root/ecrank-work/z5p/t6n0B_18.2_19.6_loose finished: 8 ranked
+03:58:21 z5p t5n1B_18.2_19.6_loose done: done: candidates 1769381531536  after S300 28987877043  after S2000 2542216  output 63  (hit-buffer overflow 0)
+03:58:21 z5p t4n2B_19.6_20.4364_loose start
+03:59:48 rankstream /root/ecrank-work/z5p/t5n1B_18.2_19.6_loose finished: 63 ranked
+05:00:48 z5p t3n3B_19.6_20.4364_loose done: 
+05:00:48 z5p t4n2A_19.6_20.4364_loose done: 
+05:00:48 z5p t4n2B_19.6_20.4364_loose done: 
+05:00:57 z5p t3n2B_16.8_18.2_loose start
+05:00:58 z5p t3n2A_16.8_18.2_loose start
+05:00:59 z5p t4n1A_16.8_18.2_loose start
+05:02:14 rankstream /root/ecrank-work/z5p/t3n3B_19.6_20.4364_loose finished: 337 ranked
+05:02:21 rankstream /root/ecrank-work/z5p/t4n2B_19.6_20.4364_loose finished: 242 ranked
+05:02:35 rankstream /root/ecrank-work/z5p/t4n2A_19.6_20.4364_loose finished: 362 ranked
+05:12:10 z5p t4n1A_16.8_18.2_loose done: done: candidates 1538402223067  after S300 27584208109  after S2000 2707122  output 181  (hit-buffer overflow 0)
+05:12:10 z5p t4n1B_16.8_18.2_loose start
+05:14:15 rankstream /root/ecrank-work/z5p/t4n1A_16.8_18.2_loose finished: 181 ranked
+05:19:44 z5p t3n2B_16.8_18.2_loose done: done: candidates 2928392319781  after S300 46290316718  after S2000 4485048  output 280  (hit-buffer overflow 0)
+05:19:44 z5p t5n0A_16.8_18.2_loose start
+05:20:37 rankstream /root/ecrank-work/z5p/t3n2B_16.8_18.2_loose finished: 280 ranked
+05:26:20 z5p t3n2A_16.8_18.2_loose done: done: candidates 2916985405856  after S300 46157680544  after S2000 4492463  output 312  (hit-buffer overflow 0)
+05:26:20 z5p t5n0B_16.8_18.2_loose start
+05:26:47 rankstream /root/ecrank-work/z5p/t3n2A_16.8_18.2_loose finished: 312 ranked
+05:28:36 z5p t4n1B_16.8_18.2_loose done: done: candidates 1489589789775  after S300 26628751157  after S2000 2602462  output 132  (hit-buffer overflow 0)
+05:28:36 z5p t4n0A_16.8_18.2_loose start
+05:28:38 z5p t5n0A_16.8_18.2_loose done: done: candidates 341434323305  after S300 6957641769  after S2000 752526  output 42  (hit-buffer overflow 0)
+05:28:38 z5p t4n0B_16.8_18.2_loose start
+05:29:46 rankstream /root/ecrank-work/z5p/t5n0A_16.8_18.2_loose finished: 42 ranked
+05:30:21 rankstream /root/ecrank-work/z5p/t4n1B_16.8_18.2_loose finished: 132 ranked
+05:45:26 z5p t5n0B_16.8_18.2_loose done: done: candidates 408033568038  after S300 8509314652  after S2000 951037  output 17  (hit-buffer overflow 0)
+05:45:26 z5p t2n3B_16.8_18.2_loose start
+05:46:07 rankstream /root/ecrank-work/z5p/t5n0B_16.8_18.2_loose finished: 17 ranked
+06:04:29 z5p t5n0A_15.7267_16.8_loose start
+06:04:49 z5p t5n0A_15.7267_16.8_loose done: done: candidates 24300902384  after S300 505307199  after S2000 57709  output 13  (hit-buffer overflow 0)
+06:04:49 z5p t5n0B_15.7267_16.8_loose start
+06:05:24 z5p t5n0B_15.7267_16.8_loose done: done: candidates 21748947078  after S300 463180188  after S2000 52326  output 8  (hit-buffer overflow 0)
+06:05:24 z5p t4n1A_15.7267_16.8_loose start
+06:06:07 z5p t4n1A_15.7267_16.8_loose done: done: candidates 83149165865  after S300 1483665945  after S2000 147780  output 56  (hit-buffer overflow 0)
+06:06:07 z5p t4n1B_15.7267_16.8_loose start
+06:06:37 rankstream /root/ecrank-work/z5p/t5n0A_15.7267_16.8_loose finished: 13 ranked
+06:06:53 rankstream /root/ecrank-work/z5p/t5n0B_15.7267_16.8_loose finished: 8 ranked
+06:06:59 z5p t4n1B_15.7267_16.8_loose done: done: candidates 90474075750  after S300 1622536505  after S2000 161353  output 57  (hit-buffer overflow 0)
+06:06:59 z5p t3n2A_15.7267_16.8_loose start
+06:07:43 rankstream /root/ecrank-work/z5p/t4n1A_15.7267_16.8_loose finished: 56 ranked
+06:08:25 rankstream /root/ecrank-work/z5p/t4n1B_15.7267_16.8_loose finished: 57 ranked
+06:11:58 z5p t3n2A_15.7267_16.8_loose done: done: candidates 168286978809  after S300 2661705212  after S2000 265117  output 98  (hit-buffer overflow 0)
+06:11:58 z5p t3n2B_15.7267_16.8_loose start
+06:12:47 rankstream /root/ecrank-work/z5p/t3n2A_15.7267_16.8_loose finished: 98 ranked
+06:14:17 z5p t3n2B_15.7267_16.8_loose done: done: candidates 164999379456  after S300 2600064375  after S2000 257223  output 75  (hit-buffer overflow 0)
+06:14:17 z5p queue26 empty
+06:15:28 rankstream /root/ecrank-work/z5p/t3n2B_15.7267_16.8_loose finished: 75 ranked
+07:10:25 z5p t4n0B_19.6_20.4364 done: 
+07:10:25 z5p t4n0B_16.8_18.2_loose done: 
+07:10:25 z5p queue24 empty
+07:10:25 z5p t4n0A_16.8_18.2_loose done: 
+07:10:25 z5p queue24 empty
+07:11:09 rankstream /root/ecrank-work/z5p/t4n0B_19.6_20.4364 finished: 449 ranked
+07:11:52 rankstream /root/ecrank-work/z5p/t4n0A_16.8_18.2_loose finished: 229 ranked
+07:12:18 rankstream /root/ecrank-work/z5p/t4n0B_16.8_18.2_loose finished: 126 ranked
+07:12:30 lanekeeper: 2 lanes, 19 queue25 lines left -> started a queue25 runner
+07:12:30 z5p t2n3B_18.2_19.0 start
+07:15:20 lanekeeper: 3 lanes, 18 queue25 lines left -> started a queue25 runner
+07:15:20 z5p t2n3B_19.0_19.35_q26170712 start
+07:15:51 z5p t2n3B_16.8_18.2_loose done: done: candidates 2718189666488  after S300 37640268727  after S2000 3690004  output 226  (hit-buffer overflow 0)
+07:15:51 z5p queue24 empty
+07:16:47 rankstream /root/ecrank-work/z5p/t2n3B_16.8_18.2_loose finished: 226 ranked
+07:18:01 z5p t2n3B_19.6_20.4364 done: 
+07:18:01 z5p t2n3B_19.0_19.35_q26170712 done: 
+07:18:13 z5p t3n3B_19.6_20.4364_q133444598 start
+07:18:17 z5p t4n2B_19.6_20.4364_q114312056 start
+07:18:21 z5p t4n0B_18.2_19.6_q6090470 start
+07:18:25 z5p t3n2B_19.6_20.4364_q55996130 start
+07:19:50 rankstream /root/ecrank-work/z5p/t2n3B_19.0_19.35_q26170712 finished: 6 ranked
+07:21:02 rankstream /root/ecrank-work/z5p/t2n3B_19.6_20.4364 finished: 1480 ranked
+07:29:55 z5p t3n2B_19.6_20.4364_q55996130 done: 
+07:29:55 z5p t4n2B_19.6_20.4364_q114312056 done: 
+07:30:20 z5p d8x5_t3n2A_18.2_20.4364 start
+07:30:25 z5p d8x9_t3n2A_18.2_20.4364 start
+07:30:36 rankstream /root/ecrank-work/z5p/t4n2B_19.6_20.4364_q114312056 finished: 32 ranked
+07:31:38 rankstream /root/ecrank-work/z5p/t3n2B_19.6_20.4364_q55996130 finished: 42 ranked
+08:27:51 z5p t4n0B_18.2_19.6_q6090470 done: 
+08:29:07 rankstream /root/ecrank-work/z5p/t4n0B_18.2_19.6_q6090470 finished: 121 ranked
+08:30:04 lanekeeper: 4 lanes, 4 queue27 lines left -> started a queue27 runner
+08:30:04 z5p d9x25_t3n2A_18.2_20.4364 start
+08:35:30 z5p t3n3B_19.6_20.4364_q133444598 done: done: candidates 8736401371220  after S300 29663002734  after S2000 7740164  output 135  (hit-buffer overflow 0)
+08:35:30 z5p t3n2B_19.6_20.4364_q59415110 start
+08:35:37 rankstream /root/ecrank-work/z5p/t3n3B_19.6_20.4364_q133444598 finished: 135 ranked
+08:42:01 z5p d8x9_t3n2A_18.2_20.4364 done: done: candidates 7455043193018  after S300 40383099589  after S2000 18382906  output 1199  (hit-buffer overflow 0)
+08:42:01 z5p d8x5_t3n2B_18.2_20.4364 start
+08:42:29 rankstream /root/ecrank-work/z5p/d8x9_t3n2A_18.2_20.4364 finished: 1199 ranked
+09:26:20 z5p t3n2B_19.6_20.4364_q59415110 done: 
+09:26:20 z5p t3n2B_18.2_19.6 start
+09:27:39 rankstream /root/ecrank-work/z5p/t3n2B_19.6_20.4364_q59415110 finished: 162 ranked
+09:36:37 z5p d8x5_t3n2A_18.2_20.4364 done: done: candidates 16135271611075  after S300 86096820393  after S2000 33483179  output 1764  (hit-buffer overflow 0)
+09:36:37 z5p d8x9_t3n2B_18.2_20.4364 start
+09:37:14 z5p d9x25_t3n2A_18.2_20.4364 done: done: candidates 3202846406128  after S300 12857398536  after S2000 4718559  output 463  (hit-buffer overflow 0)
+09:37:14 z5p d9x25_t3n2B_18.2_20.4364 start
+09:37:26 rankstream /root/ecrank-work/z5p/d9x25_t3n2A_18.2_20.4364 finished: 463 ranked
+09:37:36 rankstream /root/ecrank-work/z5p/d8x5_t3n2A_18.2_20.4364 finished: 1764 ranked
+10:09:20 z5p d9x25_t3n2B_18.2_20.4364 done: done: candidates 3187540071618  after S300 12786906816  after S2000 4706394  output 419  (hit-buffer overflow 0)
+10:09:20 z5p d4x25_t3n2B_19.6_20.4364_q71665336 start
+10:09:25 rankstream /root/ecrank-work/z5p/d9x25_t3n2B_18.2_20.4364 finished: 419 ranked
+10:11:34 z5p d8x5_t3n2B_18.2_20.4364 done: done: candidates 16063363303488  after S300 85473639819  after S2000 33163786  output 1601  (hit-buffer overflow 0)
+10:11:34 z5p d16x3_t3n2B_19.6_20.4364_q71665336 start
+10:18:45 z5p d8x9_t3n2B_18.2_20.4364 done: done: candidates 7415470840333  after S300 40055204660  after S2000 18175073  output 1141  (hit-buffer overflow 0)
+10:18:45 z5p queue27 empty
+10:19:40 z5p t2n3B_18.2_19.0 done: done: candidates 11443839349866  after S300 44639958672  after S2000 12883806  output 301  (hit-buffer overflow 0)
+10:20:20 rankstream /root/ecrank-work/z5p/t2n3B_18.2_19.0 finished: 301 ranked
+10:20:54 lanekeeper: 3 lanes, 17 queue25 lines left -> started a queue25 runner
+10:20:54 z5p t4n2B_19.6_20.4364_q130597793 start
+10:23:44 lanekeeper: 4 lanes, 17 queue25 lines left -> started a queue25 runner
+10:23:44 z5p t4n1B_18.2_19.6 start
+10:24:45 rankstream /root/ecrank-work/z5p/d8x5_t3n2B_18.2_20.4364 finished: 1601 ranked
+10:38:42 z5p d4x25_t3n2B_19.6_20.4364_q71665336 done: done: candidates 3931456826376  after S300 20888283306  after S2000 8095343  output 311  (hit-buffer overflow 0)
+10:38:42 z5p queue27 empty
+10:40:35 lanekeeper: 4 lanes, 16 queue25 lines left -> started a queue25 runner
+10:40:35 z5p t5n1B_19.6_20.4364_q216487844 start
+10:47:16 z5p t5n1B_19.6_20.4364_q216487844 done: done: candidates 770233741631  after S300 3527131912  after S2000 889045  output 12  (hit-buffer overflow 0)
+10:47:16 z5p t4n1A_18.2_19.6_q114919780 start
+10:48:40 rankstream /root/ecrank-work/z5p/d8x9_t3n2B_18.2_20.4364 finished: 1141 ranked
+10:48:53 rankstream /root/ecrank-work/z5p/d4x25_t3n2B_19.6_20.4364_q71665336 finished: 311 ranked
+10:49:24 z5p t4n2B_19.6_20.4364_q130597793 done: done: candidates 7364830817561  after S300 29230062934  after S2000 7442269  output 135  (hit-buffer overflow 0)
+10:49:24 z5p t3n2B_19.6_20.4364_q71665336 start
+10:49:30 z5p d16x3_t3n2B_19.6_20.4364_q71665336 done: done: candidates 6868185788853  after S300 37117227618  after S2000 16824008  output 557  (hit-buffer overflow 0)
+10:49:30 z5p queue27 empty
+10:51:25 lanekeeper: 4 lanes, 13 queue25 lines left -> started a queue25 runner
+10:51:25 z5p t2n3B_19.35_19.6_q26327577 start
+10:53:49 rankstream /root/ecrank-work/z5p/t5n1B_19.6_20.4364_q216487844 finished: 12 ranked
+10:59:08 rankstream /root/ecrank-work/z5p/t4n2B_19.6_20.4364_q130597793 finished: 135 ranked
+11:03:37 rankstream /root/ecrank-work/z5p/d16x3_t3n2B_19.6_20.4364_q71665336 finished: 557 ranked
+11:14:04 z5p t4n1A_18.2_19.6_q114919780 done: 
+11:14:07 z5p d8x5_t2n2B_18.2_19.6 start
+11:15:20 rankstream /root/ecrank-work/z5p/t4n1A_18.2_19.6_q114919780 finished: 94 ranked
+11:34:57 z5p t4n1B_18.2_19.6 done: 
+11:34:58 z5p t3n2B_19.6_20.4364_q71665336 done: 
+11:35:01 z5p d8x9_t2n2B_18.2_19.6 start
+11:35:06 z5p d8x5_t2n2B_16.8_18.2 start
+11:36:07 rankstream /root/ecrank-work/z5p/t4n1B_18.2_19.6 finished: 247 ranked
+11:36:42 rankstream /root/ecrank-work/z5p/t3n2B_19.6_20.4364_q71665336 finished: 132 ranked
+11:58:14 z5p d8x5_t2n2B_16.8_18.2 done: done: candidates 1360957747965  after S300 8256099580  after S2000 3571251  output 378  (hit-buffer overflow 0)
+11:58:14 z5p queue27 empty
+11:58:24 rankstream /root/ecrank-work/z5p/d8x5_t2n2B_16.8_18.2 finished: 378 ranked
+12:00:15 lanekeeper: 4 lanes, 15 queue25 lines left -> started a queue25 runner
+12:00:15 z5p t2n3B_19.0_19.35_q27768112 start
+12:11:36 z5p d8x5_t2n2B_18.2_19.6 done: 
+12:11:36 z5p queue27 empty
+12:11:36 z5p d8x9_t2n2B_18.2_19.6 done: 
+12:11:36 z5p queue27 empty
+12:11:40 z5p t2n3B_19.6_20.4364_q120806592 start
+12:11:45 z5p t3n2B_19.6_20.4364_q80128712 start
+12:15:15 rankstream /root/ecrank-work/z5p/d8x5_t2n2B_18.2_19.6 finished: 1079 ranked
+12:16:07 rankstream /root/ecrank-work/z5p/d8x9_t2n2B_18.2_19.6 finished: 850 ranked
+12:38:25 z5p t3n2B_18.2_19.6 done: done: candidates 47962518440371  after S300 218704521306  after S2000 61821359  output 1081  (hit-buffer overflow 0)
+12:38:25 z5p t4n1B_18.2_19.6_q27843271 start
+12:39:07 rankstream /root/ecrank-work/z5p/t3n2B_18.2_19.6 finished: 1081 ranked
+14:06:23 z5p t2n3B_19.35_19.6_q26327577 done: 
+14:06:23 z5p t3n2B_19.6_20.4364_q80128712 done: 
+14:06:23 z5p t2n3B_19.0_19.35_q27768112 done: 
+14:06:23 z5p t2n3B_19.6_20.4364_q120806592 done: 
+14:06:23 z5p t4n1B_18.2_19.6_q27843271 done: 
+14:06:31 z5p d8x5_t4n0A_18.2_20.4364 start
+14:06:36 z5p d8x9_t4n0A_18.2_20.4364 start
+14:06:41 z5p d9x25_t4n0A_18.2_20.4364 start
+14:06:46 z5p d4x9x5_t4n0A_18.2_20.4364_q2 start
+14:06:51 z5p d8x5_t4n1B_18.2_20.4364 start
+14:07:30 rankstream /root/ecrank-work/z5p/t4n1B_18.2_19.6_q27843271 finished: 137 ranked
+14:07:58 rankstream /root/ecrank-work/z5p/t2n3B_19.6_20.4364_q120806592 finished: 232 ranked
+14:08:08 rankstream /root/ecrank-work/z5p/t2n3B_19.0_19.35_q27768112 finished: 149 ranked
+14:09:09 rankstream /root/ecrank-work/z5p/t2n3B_19.35_19.6_q26327577 finished: 175 ranked
+14:09:39 rankstream /root/ecrank-work/z5p/t3n2B_19.6_20.4364_q80128712 finished: 270 ranked
+15:45:12 z5p d8x5_t4n1B_18.2_20.4364 done: done: candidates 8627025123639  after S300 53707899813  after S2000 20916513  output 939  (hit-buffer overflow 0)
+15:45:12 z5p d8x5_t4n1A_18.2_20.4364 start
+15:49:00 rankstream /root/ecrank-work/z5p/d8x5_t4n1B_18.2_20.4364 finished: 939 ranked
+16:04:59 z5p d9x25_t4n0A_18.2_20.4364 done: done: candidates 4840100598680  after S300 30781498091  after S2000 13722189  output 511  (hit-buffer overflow 0)
+16:04:59 z5p d8x5_t5n0A_18.2_20.4364 start
+16:07:51 rankstream /root/ecrank-work/z5p/d9x25_t4n0A_18.2_20.4364 finished: 511 ranked
+16:41:23 z5p d4x9x5_t4n0A_18.2_20.4364_q2 done: done: candidates 7943570379340  after S300 49984839273  after S2000 22155413  output 927  (hit-buffer overflow 0)
+16:41:23 z5p d8x5_t5n0B_18.2_20.4364 start
+16:44:29 rankstream /root/ecrank-work/z5p/d4x9x5_t4n0A_18.2_20.4364_q2 finished: 927 ranked
+17:01:06 z5p d8x5_t5n0A_18.2_20.4364 done: done: candidates 1938246281786  after S300 14187624185  after S2000 5970407  output 285  (hit-buffer overflow 0)
+17:01:06 z5p d4x9x5_t3n2B_18.2_20.4364_q90959765 start
+17:04:53 rankstream /root/ecrank-work/z5p/d8x5_t5n0A_18.2_20.4364 finished: 285 ranked
+17:07:08 z5p d8x5_t4n1A_18.2_20.4364 done: done: candidates 8499624843252  after S300 52504778167  after S2000 20370773  output 1073  (hit-buffer overflow 0)
+17:07:08 z5p d8x5_t4n0B_18.2_20.4364 start
+17:16:57 rankstream /root/ecrank-work/z5p/d8x5_t4n1A_18.2_20.4364 finished: 1073 ranked
+17:27:38 z5p d4x9x5_t3n2B_18.2_20.4364_q90959765 done: done: candidates 2957476462934  after S300 11876519539  after S2000 4344877  output 306  (hit-buffer overflow 0)
+17:27:38 z5p d8x9_t4n0B_18.2_20.4364 start
+17:28:14 rankstream /root/ecrank-work/z5p/d4x9x5_t3n2B_18.2_20.4364_q90959765 finished: 306 ranked
+17:31:27 z5p d8x5_t5n0B_18.2_20.4364 done: done: candidates 1965505282494  after S300 14407060320  after S2000 6112706  output 218  (hit-buffer overflow 0)
+17:31:27 z5p d9x25_t4n0B_18.2_20.4364 start
+17:33:05 rankstream /root/ecrank-work/z5p/d8x5_t5n0B_18.2_20.4364 finished: 218 ranked
+18:06:26 z5p d8x9_t4n0A_18.2_20.4364 done: done: candidates 11042132912006  after S300 90384077955  after S2000 49651608  output 1519  (hit-buffer overflow 0)
+18:06:26 z5p d4x9x5_t4n0B_18.2_20.4364_q2 start
+18:09:04 rankstream /root/ecrank-work/z5p/d8x9_t4n0A_18.2_20.4364 finished: 1519 ranked
+19:16:58 z5p d9x25_t4n0B_18.2_20.4364 done: done: candidates 5029697865619  after S300 32708319578  after S2000 14618101  output 486  (hit-buffer overflow 0)
+19:16:58 z5p d8x5_t2n2B_18.2_19.6_q40869921 start
+19:18:25 rankstream /root/ecrank-work/z5p/d9x25_t4n0B_18.2_20.4364 finished: 486 ranked
+21:01:29 z5p d4x9x5_t4n0B_18.2_20.4364_q2 done: done: candidates 8154043354814  after S300 52240480720  after S2000 23354142  output 838  (hit-buffer overflow 0)
+21:01:29 z5p d8x5_t2n2B_19.6_20.4364 start
+21:03:37 rankstream /root/ecrank-work/z5p/d4x9x5_t4n0B_18.2_20.4364_q2 finished: 838 ranked
+21:11:05 z5p d8x5_t2n2B_18.2_19.6_q40869921 done: done: candidates 12599596055101  after S300 76539546115  after S2000 32943701  output 876  (hit-buffer overflow 0)
+21:11:05 z5p d8x9_t2n2B_18.2_19.6_q49015000 start
+21:11:44 rankstream /root/ecrank-work/z5p/d8x5_t2n2B_18.2_19.6_q40869921 finished: 876 ranked
+21:45:25 z5p d8x9_t4n0B_18.2_20.4364 done: done: candidates 11283846219329  after S300 93293676495  after S2000 51697230  output 1340  (hit-buffer overflow 0)
+21:45:25 z5p d8x9_t2n2B_19.6_20.4364 start
+21:48:18 rankstream /root/ecrank-work/z5p/d8x9_t4n0B_18.2_20.4364 finished: 1340 ranked
+22:06:30 z5p d8x9_t2n2B_18.2_19.6_q49015000 done: done: candidates 4724069519138  after S300 29021431319  after S2000 14578035  output 412  (hit-buffer overflow 0)
+22:06:30 z5p d9x25_t2n2B_18.2_20.4364 start
+22:06:51 rankstream /root/ecrank-work/z5p/d8x9_t2n2B_18.2_19.6_q49015000 finished: 412 ranked
+01:36:29 z5p d8x5_t4n0A_18.2_20.4364 done: done: candidates 23728231280614  after S300 192852078468  after S2000 90842279  output 2373  (hit-buffer overflow 0)
+01:36:29 z5p d4x9x5_t2n2B_18.2_20.4364 start
+01:40:37 rankstream /root/ecrank-work/z5p/d8x5_t4n0A_18.2_20.4364 finished: 2373 ranked
+02:09:55 z5p d9x25_t2n2B_18.2_20.4364 done: done: candidates 25091240021053  after S300 116395017349  after S2000 47140437  output 1624  (hit-buffer overflow 0)
+02:09:55 z5p d8x5_t3n1A_18.2_20.4364 start
+02:10:31 rankstream /root/ecrank-work/z5p/d9x25_t2n2B_18.2_20.4364 finished: 1624 ranked
+02:44:43 z5p d8x5_t4n0B_18.2_20.4364 done: done: candidates 24004220688015  after S300 196371296787  after S2000 92894535  output 2169  (hit-buffer overflow 0)
+02:44:43 z5p d9x25_t3n1A_18.2_20.4364 start
+02:53:01 z5p d8x9_t2n2B_19.6_20.4364 done: done: candidates 47693697271540  after S300 292881656820  after S2000 146998716  output 3421  (hit-buffer overflow 0)
+02:53:01 z5p d4x9x5_t3n1A_18.2_19.6_q2 start
+02:53:41 rankstream /root/ecrank-work/z5p/d8x9_t2n2B_19.6_20.4364 finished: 3421 ranked
+02:54:50 rankstream /root/ecrank-work/z5p/d8x5_t4n0B_18.2_20.4364 finished: 2169 ranked
+03:19:36 z5p d4x9x5_t3n1A_18.2_19.6_q2 done: done: candidates 5311420161997  after S300 28656822183  after S2000 11653488  output 772  (hit-buffer overflow 0)
+03:19:36 z5p d4x9x5_t3n1A_19.6_20.4364_q249017770 start
+03:46:02 rankstream /root/ecrank-work/z5p/d4x9x5_t3n1A_18.2_19.6_q2 finished: 772 ranked
+04:44:26 z5p d9x25_t3n1A_18.2_20.4364 done: done: candidates 17832885626596  after S300 96126088317  after S2000 39020016  output 1395  (hit-buffer overflow 0)
+04:44:26 z5p d8x9_t3n1A_18.2_19.6 start
+04:56:54 rankstream /root/ecrank-work/z5p/d9x25_t3n1A_18.2_20.4364 finished: 1395 ranked
+05:08:50 z5p d4x9x5_t3n1A_19.6_20.4364_q249017770 done: done: candidates 22366552439612  after S300 121078571624  after S2000 49184050  output 1538  (hit-buffer overflow 0)
+05:08:50 z5p d8x9_t3n1A_19.6_20.4364_q179927398 start
+05:24:20 z5p d8x9_t3n1A_18.2_19.6 done: done: candidates 7380355615104  after S300 52403784458  after S2000 26416957  output 1156  (hit-buffer overflow 0)
+05:24:20 z5p d8x5_t3n1B_18.2_20.4364 start
+05:51:13 z5p d4x9x5_t2n2B_18.2_20.4364 done: done: candidates 41794654093946  after S300 193966530916  after S2000 78622731  output 2762  (hit-buffer overflow 0)
+05:51:13 z5p d8x9_t3n1B_18.2_20.4364 start
+05:52:08 rankstream /root/ecrank-work/z5p/d4x9x5_t2n2B_18.2_20.4364 finished: 2762 ranked
+06:24:52 rankstream /root/ecrank-work/z5p/d4x9x5_t3n1A_19.6_20.4364_q249017770 finished: 1538 ranked
+06:28:45 rankstream /root/ecrank-work/z5p/d8x9_t3n1A_18.2_19.6 finished: 1156 ranked
+06:52:52 z5p d8x5_t2n2B_19.6_20.4364 done: done: candidates 102966410529035  after S300 625229701215  after S2000 269006085  output 5460  (hit-buffer overflow 0)
+06:52:52 z5p d9x25_t3n1B_18.2_20.4364 start
