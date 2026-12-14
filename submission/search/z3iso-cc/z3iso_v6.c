@@ -29,7 +29,7 @@ static int R, S, KK, C; static int MODE = 0; static int MOD0 = 27;
 static double HMAX, HMIN = 0;
 static int SHARD, NSH;
 static int PMAX, QMAX, QMIN = 5;
-static i64 mlist[32]; static int nm = 0;
+static i64 mlist[256]; static int nm = 0;
 
 static int *primes; static int np;
 static int *sp; static int nsp;          // split primes p = 1 mod 3 with 3 a cube mod p, p <= PMAX
@@ -295,7 +295,7 @@ static void test_u(i128 u, i128 D, i64 m, int sigma, i128 Kv) {
 static i128 CRT_M; static i128 CRT_e[17]; // e[0] for MOD0 part, e[1+i] for seed i
 static int *ctab[100000]; // cube-root tables for seeds (index by ql index), NULL if q too large
 static u64 kmodv[17][16]; // kmodv[depth][i] = K_partial mod q_i
-static u64 mmod[32][16];  // m mod q_i
+static u64 mmod[256][16];  // m mod q_i
 
 static void setup_crt(void) {
   CRT_M = (i128)MOD0 * Qprod;
